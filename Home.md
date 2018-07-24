@@ -2,7 +2,7 @@ Privacy Policy
 This privacy policy has been compiled to better serve our users who are concerned with how their information and data are collected and used.
 Please read the privacy policy carefully to get a clear understanding of how we collect, use, protect or otherwise handle your personal information.
 Changes to our Privacy Policy Our Privacy Policy may change from time to time. We will post any privacy policy changes on this page, so please review it periodically.
-If there are any questions regarding this privacy policy, you may contact us at wangling6255@gmail.com. We will try to answer you as soon as possible.
+If there are any questions regarding this privacy policy, you may contact us at chenyu190435@gmail.com. We will try to answer you as soon as possible.
 Data collected and used by us 1.What personal information do we collect from users who use our product? we do not ask users to register personal account or login with an account. Except for necessary data for routine purpose that we collect and store to operate the service, we do not record any personal information or sensitive data, like contacts, address, cellphone number etc. The general data information that we collected from users includes:
 Device Information We will collect some specific information about your device, such as cellphone model number, operating system version. The information is only used for customer service purpose.
 Network Connection Status By allowing application to connect network, we will detect users’ network operations and state, so that our server can better serve the users.
